@@ -1,0 +1,19 @@
+{
+  "_comment": "In-situ polymerised gel: acrylamide (AM) + PEGDA-700 cross-linked with AIBN inside a LiTFSI / nitrile melt, on one fixed support membrane. Bounds are a first proposal around the 2025 recipe (15 wt % polymer, 2 M LiTFSI in succinonitrile); narrow or widen them to what can actually be made. Keep the membrane, cell and measurement temperature the same for every row.",
+  "target": "conductivity_mS_cm",
+  "log_target": true,
+  "decimals": 3,
+  "continuous": [
+    {"name": "polymer_wt_pct", "low": 5, "high": 25, "unit": "wt % of AM + PEGDA in the precursor"},
+    {"name": "pegda_frac", "low": 0.1, "high": 0.9, "unit": "PEGDA-700 share of the monomer mass"},
+    {"name": "litfsi_molL", "low": 0.5, "high": 2.5, "unit": "mol/L in the liquid"},
+    {"name": "aibn_wt_pct", "low": 0.5, "high": 3.0, "unit": "wt % of the monomer mass"},
+    {"name": "cure_temp_C", "low": 55, "high": 80, "unit": "degC"}
+  ],
+  "mixture_total": 1.0,
+  "mixture": [
+    {"name": "w_SN", "low": 0.5, "high": 1.0, "unit": "mass fraction of the solvent: succinonitrile"},
+    {"name": "w_ADN", "low": 0.0, "high": 0.5, "unit": "mass fraction of the solvent: adiponitrile"},
+    {"name": "w_FEC", "low": 0.0, "high": 0.1, "unit": "mass fraction of the solvent: fluoroethylene carbonate"}
+  ]
+}

@@ -1,0 +1,3 @@
+sample_id,polymer_wt_pct,pegda_frac,litfsi_molL,aibn_wt_pct,cure_temp_C,w_SN,w_ADN,w_FEC,conductivity_mS_cm,membrane,thickness_um,R_ohm,temperature_C,date,notes
+S-001,15,0.5,2.0,1.0,70,1.0,0.0,0.0,,PVDF-HFP/SN/LiTFSI,,,25,,"example of a pending row: type conductivity_mS_cm after measuring"
+S-002,15,0.5,2.0,1.0,70,0.8,0.2,0.0,,PVDF-HFP/SN/LiTFSI,,,25,,"example of a pending row"

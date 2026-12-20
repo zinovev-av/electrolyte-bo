@@ -1,0 +1,3 @@
+strategy,median,worst,within_2pct_of_opt,within_2pct_after_12,within_2pct_after_20
+bo,3.701,3.5612,0.75,0.25,0.45
+random,3.5724,3.4605,0.15,0.0,0.05

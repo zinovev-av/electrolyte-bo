@@ -1,0 +1,15 @@
+{
+  "_comment": "Design space of the virtual lab: LiPF6 concentration plus a blend of three stock solvent systems.",
+  "target": "conductivity_mS_cm",
+  "log_target": true,
+  "decimals": 3,
+  "continuous": [
+    {"name": "c_LiPF6_molL", "low": 0.2, "high": 2.0, "unit": "mol/L"}
+  ],
+  "mixture_total": 1.0,
+  "mixture": [
+    {"name": "frac_EC_DMC_1_1", "low": 0.0, "high": 1.0},
+    {"name": "frac_EC_EMC_3_7", "low": 0.0, "high": 1.0},
+    {"name": "frac_EMC_FEC_19_1", "low": 0.0, "high": 1.0}
+  ]
+}

@@ -1,0 +1,31 @@
+name: tests and figures
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - name: Re-run the benchmark and refresh the figures
+        run: python scripts/run_benchmark.py
+      - name: Commit refreshed figures
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add figures results/summary.csv
+          git diff --cached --quiet || git commit -m "Refresh benchmark figures [skip ci]"
+          git push
